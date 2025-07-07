@@ -1,5 +1,7 @@
 # 🚀 Salesforce LangChain CRM Intelligence Platform
 
+![CRM LangChain Demo](crm-langchain.gif)
+
 Transform your Salesforce CRM data into actionable business intelligence with AI-powered insights, automated sales scripts, and comprehensive analytics.
 
 ## ✨ Features
