@@ -1,0 +1,10 @@
+streamlit==1.45.1
+python-dotenv==1.0.1
+langchain==0.3.25
+langchain_openai==0.3.20
+langchain-community==0.3.24
+gTTS==2.5.0
+langchain-core==0.3.64
+plotly==6.1.2
+langchain-salesforce==0.2.0
+langchain-tavily==0.2.1

@@ -1,0 +1,16 @@
+version: '3.1'
+
+services:
+  streamlit_crm:
+    image: streamlit_crm
+    build: 
+        context: ./streamlit_crm
+        dockerfile: Dockerfile
+    restart: always
+    env_file:
+    - ./streamlit_crm/config/dev.env
+    command: "streamlit run streamlit/🏠_home.py"
+    ports:
+        - 8528:8501
+    volumes:
+        - ./streamlit_crm:/usr/src/app
